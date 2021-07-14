@@ -16,6 +16,8 @@
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_106v_107r.tif&RGN=0.1150,0.1667,0.3432,0.6224&wID=5000&CVT=JPEG)
 - The Venetus B only has main scholia in Books 8 and 10, with the exception of one instance: Book 10, line 285 (on 135r) there is an interlinear scholion:
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_134v_135r.tif&RGN=0.4906,0.5581,0.2069,0.03353&wID=5000&CVT=JPEG)
+- there is also one interior scholion on 136r in Book 10: 
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_135v_136r.tif&RGN=0.4716,0.5092,0.04145,0.07623&wID=5000&CVT=JPEG)
 - Scholion markers numbered
 - there are no lemmas in this manuscript's scholia
 - there is one dingbat done in the same hand as the main scholia, yet there are no other examples in the book or the iliad
