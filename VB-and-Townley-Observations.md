@@ -15,3 +15,6 @@
 - Occasionally see multiple "fish tails" in one scholia
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f079r.tif&RGN=0.6375,0.4804,0.2493,0.1909&wID=5000&CVT=JPEG)
 
+
+Action Point: Compare chronology of the four scholia documents of the Townley
+
