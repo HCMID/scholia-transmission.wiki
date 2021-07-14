@@ -5,6 +5,7 @@
 ## Townley
 - The Townley contains a lot of content that isn't found in any other manuscript
 - Scholia markers dingbats 
+- Have lemmas (generally)
 - Four distinct "documents" of scholia
 > * Main
 > * Interior
