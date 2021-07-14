@@ -13,6 +13,9 @@
 > * Intermarginal
 > * Interlinear
 - Some evidence the different zones come from different sources because scribe maintains these zones even when inconvenient
+> * Long interlinear scholia on 28v (could reasonably be main) 
+> * Really short main scholia on 29r (could reasonably be interlinear)
+> * Main scholia (3rd scholia marker) skipped on 29r and placed at the bottom of the page rather than in the interior scholia zone
 - Occasionally see multiple "fish tails" in one scholia
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f079r.tif&RGN=0.6375,0.4804,0.2493,0.1909&wID=5000&CVT=JPEG)
 
