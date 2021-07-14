@@ -2,6 +2,7 @@
 ## Venetus B
 - The Venetus B will generally combine and consolidate scholia that the Townley will break up, and most scholia are just a few lines long. One notable exception is on 106v:
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_106v_107r.tif&RGN=0.1150,0.1667,0.3432,0.6224&wID=5000&CVT=JPEG)
+- The Venetus B only has main scholia in Books 8 and 10, with the exception of one instance: Book 10, line 285 (on 135r) there is an interlinear scholion
 - Scholia markers numbered
 - there are no lemma in this manuscript's scholia
 -The Vb only has 3 instances of athetesis in Book 8 and one mention of the word διακόψαι, to cut in two, in Book 8
