@@ -18,6 +18,7 @@
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_134v_135r.tif&RGN=0.4906,0.5581,0.2069,0.03353&wID=5000&CVT=JPEG)
 - Scholion markers numbered
 - there are no lemmas in this manuscript's scholia
+- there is one dingbat done in the same hand as the main scholia, yet there are no other examples in the book or the iliad
 -The Vb only has 3 instances of athetesis in Book 8 and one mention of the word διακόψαι, to cut in two, in Book 8
 - καλῶς is the first lexical unit in 3 scholia from Book 8 and 5 scholia from Book 10; this lexical unit is also mentioned in 6 other scholia in Book 8 and 2 other scholia in Book 10, but not as the first one
 - ἠθικῶς is the first lexical unit in 5 scholia in Book 8, and is present in one other scholion in the Book; ἠθικῶς doesn't show up at all in Book 10
