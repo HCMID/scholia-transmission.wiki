@@ -6,8 +6,8 @@
 - The Townley contains a lot of content that isn't found in any other manuscript
 - Scholia markers dingbats 
 - Four distinct "documents" of scholia
-* Main
-* Interior
-* Intermarginal
-* Interlinear
+> * Main
+> * Interior
+> * Intermarginal
+> * Interlinear
 
