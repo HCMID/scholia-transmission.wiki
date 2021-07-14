@@ -2,8 +2,10 @@
 ## Venetus B
 - The Venetus B will generally combine and consolidate scholia that the Townley will break up
 - Scholia markers numbered
--The Vb only has 3 instances of athetisis in Book 8 and one mention of the word διακόψαι, to cut in two, in Book 8
-- καλῶς is the first lexical unit in 3 scholia from book 8 and 5 scholia from book 10; this lexical unit is also mentioned in 6 other scholia in book 8 and 2 other scholia in book 10, but not as the first one
+- there are no lemma in this manuscript's scholia
+-The Vb only has 3 instances of athetesis in Book 8 and one mention of the word διακόψαι, to cut in two, in Book 8
+- καλῶς is the first lexical unit in 3 scholia from Book 8 and 5 scholia from Book 10; this lexical unit is also mentioned in 6 other scholia in Book 8 and 2 other scholia in Book 10, but not as the first one
+- ἠθικῶς is the first lexical unit in 5 scholia in Book 8, and is present in one other scholion in the Book; ἠθικῶς doesn't show up at all in Book 10
 ## Townley
 - The Townley contains a lot of content that isn't found in any other manuscript
 - Scholia markers dingbats 
