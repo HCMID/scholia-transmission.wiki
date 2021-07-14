@@ -1,6 +1,6 @@
 # Scholia Relations in the Venetus B and Townley Manuscripts
 ## Venetus B
-- The Venetus B will generally combine and consolidate scholia that the Townley will break up
+- The Venetus B will generally combine and consolidate scholia that the Townley will break up, and most scholia are just a few lines long. One notable exception is on 106v:
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_106v_107r.tif&RGN=0.1150,0.1667,0.3432,0.6224&wID=5000&CVT=JPEG)
 - Scholia markers numbered
 - there are no lemma in this manuscript's scholia
