@@ -56,5 +56,6 @@ scholion:
 ## Notes
 
 Action Point: Compare chronology of the four scholia documents of the Townley
+
 Do Townley interior scholia show up in the Venetus B? --> Yes. 
 
