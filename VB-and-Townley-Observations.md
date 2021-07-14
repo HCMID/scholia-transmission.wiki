@@ -19,6 +19,7 @@
 - there is also one interior scholion on 136r in Book 10: 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_135v_136r.tif&RGN=0.4716,0.5092,0.04145,0.07623&wID=5000&CVT=JPEG)
 - Scholion markers numbered
+- some scholia are written out of order:
 - there are no lemmas in this manuscript's scholia
 - there is one dingbat done in the same hand as the main scholia, yet there are no other examples in the book or the iliad
 -The Vb only has 3 instances of athetesis in Book 8 and one mention of the word διακόψαι, to cut in two, in Book 8
