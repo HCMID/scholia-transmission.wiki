@@ -1,4 +1,8 @@
 # Scholia Relations in the Venetus B and Townley Manuscripts
+## An Interesting Example: The Rosy-Fingered Dawn Scholion
+### Venetus B
+Ταύτην τὴν ῥαψωδίαν κολοβο μάχην καλοῦσι: συντέμνει γὰρ τὴν διήγησιν συναχθόμενος τοῖς <rs type="ethnic" n="urn:cite2:hmt:place.v1:place96">Ἀχαιοῖς</rs>:κροκόπεπλος δὲ ἡ <persName n="urn:cite2:hmt:pers.v1:pers286">Ἠὼς</persName> λέγεται,  ὅταν πολὺ σκότους ἔχη, ὀλίγον δὲ φωτός: τὸ δὲ <rs type="waw">ῥοδοδάκτυλος</rs> ἐναντίον: ποιητικὴ δέ ἐστιν ἡ περίφρασις: ὡσεὶ εἶπεν: <q>ἡμέρα μὲν γέγονε</q>: τὸ δὲ <rs type="waw">ἐκίδνατο</rs> ἐν παρατάσει:σφαιροειδὴς γὰρ οὖσα ἡ γῆ, οὐ πᾶσα ὑφὲν φωτίζεται
+### Townley
 ## Venetus B
 - The Venetus B will generally combine and consolidate scholia that the Townley will break up, and most scholia are just a few lines long. One notable exception is on 106v:
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_106v_107r.tif&RGN=0.1150,0.1667,0.3432,0.6224&wID=5000&CVT=JPEG)
