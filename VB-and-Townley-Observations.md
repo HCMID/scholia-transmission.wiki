@@ -1,4 +1,11 @@
 # Scholia Relations in the Venetus B and Townley Manuscripts
+
+## Overall Thoughts in Paragraph Form 
+
+Based on our observations of the Venetus B and the Burney 86, we can conclude that the scribes draw on similar but not identical sources for their scholia content. Some scholia are unique to one manuscript but the Burney 86 tends to have more unique content than the Venetus B. The manuscripts differ in their presentation of the content that is shared. The B86 scribe tends to separate comments on different words of a line into different scholia while the vB scribe tends to group multiple comments on one Iliad line into one scholion. The Burney 86 has four zones of scholia content -- main, interior, interlinear, and intermarginal -- whereas the Venetus B has mostly main scholia with very few interior or interlinear scholia. We find scholia common to both manuscripts in the main and interior zones of the B86. 
+
+This pattern transmission indicates that at some point in the scholarly history these manuscripts shared scholia sources but either prior to the creation of these manuscripts or during the creation of these manuscripts, some of the sources were differentiated. 
+
 ## An Interesting Example: The Rosy-Fingered Dawn Scholion
 ### Venetus B
 Ταύτην τὴν ῥαψωδίαν **κολοβο** μάχην καλοῦσι: συντέμνει γὰρ τὴν διήγησιν συναχθόμενος τοῖς <rs type="ethnic" n="urn:cite2:hmt:place.v1:place96">Ἀχαιοῖς</rs>:
@@ -46,8 +53,8 @@ scholion:
 - Occasionally see multiple "fish tails" in one scholia
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f079r.tif&RGN=0.6375,0.4804,0.2493,0.1909&wID=5000&CVT=JPEG)
 
+## Notes
 
 Action Point: Compare chronology of the four scholia documents of the Townley
-
-Do Townley interior scholia show up in the Venetus B? 
+Do Townley interior scholia show up in the Venetus B? --> Yes. 
 
