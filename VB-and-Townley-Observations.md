@@ -18,6 +18,11 @@
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_134v_135r.tif&RGN=0.4906,0.5581,0.2069,0.03353&wID=5000&CVT=JPEG)
 - there is also one interior scholion on 136r in Book 10: 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_135v_136r.tif&RGN=0.4716,0.5092,0.04145,0.07623&wID=5000&CVT=JPEG)
+- there is one dingbat (the grumpy/confused face) written in the same hand:
+scholion marker:
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_113v_114r.tif&RGN=0.6022,0.6109,0.04274,0.03578&wID=5000&CVT=JPEG)
+scholion:
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_113v_114r.tif&RGN=0.7526,0.5818,0.09322,0.09384&wID=5000&CVT=JPEG)
 - Scholion markers numbered
 - some scholia are written out of order:
 - there are no lemmas in this manuscript's scholia
