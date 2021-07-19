@@ -36,7 +36,7 @@ First Word Significance in the Iliad Manuscript Corpora
 - λειπει η (it is left out) *
 - και πως
 - εν σχηματι
-- εικοτως διομηδης
+- εικοτως διομηδης (suitably Diomedes)
 - δια της
 - απο του
 - ως φιλελλην
@@ -66,7 +66,5 @@ First Word Significance in the Iliad Manuscript Corpora
 - απο του
 - το εξης (the word order)
 
-
-# Groupings of synonymous terms
 
 
