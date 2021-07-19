@@ -45,8 +45,8 @@ First Word Significance in the Iliad Manuscript Corpus
 - ως καλυψαμενω
 
 # Venetus B
-- αντι του
-- προς το
+- αντι του (instead of)
+- προς το (regarding the [word])
 - την μεν
 - ινα μη
 - ευ το
