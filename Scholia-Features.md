@@ -1,8 +1,10 @@
 ## Potential Features for Testing
 
--The presence or absence of chronological indicators, ex:
+-The presence or absence of chronological indicators, ex: Diogenes 1st cen. BC, Nicanor, 2nd cen. CE
 
 -The length of scholia and presence of multiple scholia endings
 
--The presence or absence of common scholia first words including bi-grams and tri-grams, ex:
+-The presence or absence of common scholia first words including bi-grams and tri-grams, ex: οτι ζηνοδοτος,
+
+-Percentage of certain topics as defined by topic modelling
 
