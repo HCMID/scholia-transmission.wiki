@@ -3,13 +3,13 @@ First Word Significance in the Iliad Manuscript Corpus
 # Venetus A
 - οτι ζηνοδοτος (because Zenodotus)
 - εν αλλω (in anοther)
-- οτι αντι ([there is a critical mark] because this alternate [reading])
+- οτι αντι ([there is a critical mark] because this alternate [reading]) *
 - ουτως αρισταρχος (so Aristarchus)
-- οτι το (because the [word])
+- οτι το (because the [word]) *
 - αντι του (instead of)
-- βραχυ διασταλτεον (place a comma/shortstop)
+- βραχυ διασταλτεον (place a comma/shortstop) *
 - προς το (regarding the [word])
-- η διπλη (the critical sign)
+- η διπλη (the critical sign) *
 - γραφεται και (its also written)
 - προς την (regarding the [word])
 - οτι ου
