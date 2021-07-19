@@ -6,7 +6,7 @@ Critical signs:
 - οτι ελλειπει (because it is left out)
 
 
-Verbal adjs: 
+Adverbs: 
 - καλῶς
 - διχῶς
 - πιθανῶς
