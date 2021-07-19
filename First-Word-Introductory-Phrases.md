@@ -1,4 +1,4 @@
-First Word Significance in the Iliad Manuscript Corpus
+First Word Significance in the Iliad Manuscript Corpora
 
 # Venetus A
 - οτι ζηνοδοτος (because Zenodotus)
