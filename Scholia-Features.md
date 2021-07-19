@@ -4,9 +4,10 @@
 
 -The length of scholia and presence of multiple scholia endings
 
--The presence or absence of common scholia first words including bi-grams and tri-grams, ex: οτι ζηνοδοτος
+-The presence or absence of common scholia first words, including bi-grams and tri-grams, ex: οτι ζηνοδοτος
 
 -The presence or absence of other key phrases
 
 -Percentage of certain topics as defined by topic modelling
 
+-Presence or absence of non-linguistic features (NB: this may only be useful for the Venetus A)
