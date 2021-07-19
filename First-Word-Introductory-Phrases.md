@@ -1,39 +1,39 @@
 First Word Significance in the Iliad Manuscript Corpus
 
 # Venetus A
-- οτι ζηνοδοτος
-- εν αλλω
-- οτι αντι
-- ουτως αρισταρχος
-- οτι το
-- αντι του
-- βραχυ διασταλτεον
-- προς το
-- η διπλη
-- γραφεται και
-- προς την
+- οτι ζηνοδοτος (because Zenodotus)
+- εν αλλω (in anοther)
+- οτι αντι ([there is a critical mark] because this alternate [reading])
+- ουτως αρισταρχος (so Aristarchus)
+- οτι το (because the [word])
+- αντι του (instead of)
+- βραχυ διασταλτεον (place a comma/shortstop)
+- προς το (regarding the [word])
+- η διπλη (the critical sign)
+- γραφεται και (its also written)
+- προς την (regarding the [word])
 - οτι ου
-- δια του
-- ουτως δια
-- σημειουνται τινες
-- οτι ελλειπει
-- εν τη
-- το εξης
-- αθετειται οτι
-- επι το
+- δια του (with the [word])
+- ουτως δια (so after)
+- σημειουνται τινες (what is noted [critical sign])
+- οτι ελλειπει (because it is left out)
+- εν τη (in the [word])
+- το εξης (the word order)
+- αθετειται οτι (it is athetized because)
+- επι το (with reference to)
 
 # Burney 86
-- αντι του
-- δια του
-- γραφεται και
-- το εξης
-- δια το
-- υφ' εν
-- τα μεν
-- παρα το
-- ουκ επειν
-- ο δε
-- λειπει η
+- αντι του (instead of)
+- δια του (with the [word])
+- γραφεται και (its also written)
+- το εξης (the word order)
+- δια το (with the [word])
+- υφ' εν (hyphen)
+- τα μεν (instead the)
+- παρα το (from the [word])
+- ουκ επειν (not when)
+- ο δε 
+- λειπει η (it is left out)
 - και πως
 - εν σχηματι
 - εικοτως διομηδης
@@ -65,4 +65,8 @@ First Word Significance in the Iliad Manuscript Corpus
 - απο των
 - απο του
 - το εξης
+
+
+# Groupings of synonymous terms
+
 
