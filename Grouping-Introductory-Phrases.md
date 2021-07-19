@@ -1,6 +1,6 @@
-Names: 
-
 Critical signs: 
+- η διπλη
+- 
 
 Verbal adjs: 
 - καλῶς
