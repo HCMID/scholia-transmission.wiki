@@ -32,6 +32,6 @@ Grammatical comments:
 - υφ' εν (hyphen)
 
 Literary Arguments:
-- το εξης (the word order)
-- αθετειται οτι (it is athetized because)
-- λειπει η (it is left out)
+- το εξης (the word order) --> potentially highlights a quote
+- αθετειται οτι (it is athetized because) --> goes in critical signs? 
+- λειπει η (it is left out) --> explaining gloss where expression is missing a word 
