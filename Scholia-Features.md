@@ -6,7 +6,7 @@
 
 -The presence or absence of common scholia first words, including bi-grams and tri-grams, ex: οτι ζηνοδοτος
 
--The presence or absence of other key phrases
+-The presence or absence of other key phrases, words that breakup condensed scholia, different forms of qoutuiions "Z graphei" ἁντι του"
 
 -Percentage of certain topics as defined by topic modelling
 
