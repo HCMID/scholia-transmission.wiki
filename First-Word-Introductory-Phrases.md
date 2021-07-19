@@ -2,24 +2,24 @@ First Word Significance in the Iliad Manuscript Corpus
 
 # Venetus A
 - οτι ζηνοδοτος (because Zenodotus)
-- εν αλλω (in anοther)
+- εν αλλω (in anοther) *
 - οτι αντι ([there is a critical mark] because this alternate [reading]) *
 - ουτως αρισταρχος (so Aristarchus)
 - οτι το (because the [word]) *
-- αντι του (instead of)
+- αντι του (instead of) (should be a stand alone?) 
 - βραχυ διασταλτεον (place a comma/shortstop) *
 - προς το (regarding the [word])
 - η διπλη (the critical sign) *
-- γραφεται και (its also written)
+- γραφεται και (its also written) (should be a stand alone)
 - προς την (regarding the [word])
 - οτι ου
 - δια του (with the [word])
 - ουτως δια (so after)
-- σημειουνται τινες (what is noted [critical sign])
-- οτι ελλειπει (because it is left out)
+- σημειουνται τινες (what is noted [critical sign])*
+- οτι ελλειπει (because it is left out) *
 - εν τη (in the [word])
-- το εξης (the word order)
-- αθετειται οτι (it is athetized because)
+- το εξης (the word order) *
+- αθετειται οτι (it is athetized because) *
 - επι το (with reference to)
 
 # Burney 86
@@ -28,12 +28,12 @@ First Word Significance in the Iliad Manuscript Corpus
 - γραφεται και (its also written)
 - το εξης (the word order)
 - δια το (with the [word])
-- υφ' εν (hyphen)
+- υφ' εν (hyphen) *
 - τα μεν (instead the)
 - παρα το (from the [word])
 - ουκ επειν (not when)
 - ο δε 
-- λειπει η (it is left out)
+- λειπει η (it is left out) *
 - και πως
 - εν σχηματι
 - εικοτως διομηδης
