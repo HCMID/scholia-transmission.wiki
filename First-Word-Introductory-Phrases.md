@@ -50,7 +50,7 @@ First Word Significance in the Iliad Manuscript Corpus
 - την μεν
 - ινα μη
 - ευ το
-- δια του
+- δια του (with the [word])
 - δεικνυσιν οτι
 - το μεν
 - πιθανως εκ
@@ -61,10 +61,10 @@ First Word Significance in the Iliad Manuscript Corpus
 - καλως το
 - και πως
 - επεστη ταχεως
-- δια το
+- δια το 
 - απο των
 - απο του
-- το εξης
+- το εξης (the word order)
 
 
 # Groupings of synonymous terms
