@@ -4,7 +4,7 @@ Critical signs:
 - οτι το (because the [word])
 - σημειουνται τινες (what is noted [critical sign])
 - οτι ελλειπει (because it is left out)
-
+- αθετειται οτι (it is athetized because)
 
 Adverbs: 
 - καλῶς
@@ -25,7 +25,6 @@ Linking to other readings:
 - ἄλλως
 - εν αλλω (in anοther)
 
-
 Grammatical comments: 
 - προπαροξυτόνως
 - βραχυ διασταλτεον (place a comma/shortstop)
@@ -33,5 +32,4 @@ Grammatical comments:
 
 Literary Arguments:
 - το εξης (the word order) --> potentially highlights a quote
-- αθετειται οτι (it is athetized because) --> goes in critical signs? 
 - λειπει η (it is left out) --> explaining gloss where expression is missing a word 
