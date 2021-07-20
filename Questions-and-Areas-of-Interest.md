@@ -24,7 +24,7 @@ isolate later discussion of same topics after Aristarchus
 
 story themes
 
-
+relation of different areas in the Iliad to chronological origins of the scholia
 grammatical topics
 
 other topics of concern to commentators
