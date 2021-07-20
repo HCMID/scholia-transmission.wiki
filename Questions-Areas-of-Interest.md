@@ -15,3 +15,8 @@ isolate aristarchus material
 isolate later discussion of same topics after Aristarchus
 
 story themes
+
+
+grammatical topics
+
+other topics of concern to commentators
