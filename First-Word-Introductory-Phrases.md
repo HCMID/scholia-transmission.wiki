@@ -1,7 +1,7 @@
 First Word Significance in the Iliad Manuscript Corpora
 
 # Venetus A
-- οτι ζηνοδοτος (because Zenodotus)
+- ✂️ οτι ζηνοδοτος (because Zenodotus)
 - εν αλλω (in anοther) *
 - οτι αντι ([there is a critical mark] because this alternate [reading]) *
 - ουτως αρισταρχος (so Aristarchus)
