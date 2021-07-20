@@ -1,7 +1,7 @@
 ## Questions
 Week 7
 
-AC-Length of scholia
+AC
 
 - can we split long *scholia* into multiple content units based on key introductory words/phrases?
 - average length of *scholia* in different documents? (In particular, in MSS like Burney 86 and VA with multiple documents in one MS)
@@ -27,3 +27,4 @@ story themes
 grammatical topics
 
 other topics of concern to commentators
+What are the "greatest hits" of the Iliad? Would those have more scholia because there's an interest in having background info on these greatest hits, or would they have comparatively less scholia because they are well-known episodes?
