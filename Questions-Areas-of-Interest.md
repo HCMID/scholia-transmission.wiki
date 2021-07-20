@@ -8,6 +8,12 @@ AC-Length of scholia
 - can we align *scholia* in multiple MSS on neighboring or nearby lines?
 - can we measure number of *scholia* on given line?
 
+AH
+
+- What areas of the Iliad are the "greatest hits" from the perspective of the ancients?
+- Do these lines of the Iliad feature more or less horizontal and vertical variation than the manuscript generally?
+- What characteristics do the scholia in these areas have?
+
 ## Areas of Interest
 *what can we learn from the results of our topic model?*
 
