@@ -9,7 +9,7 @@ First Word Significance in the Iliad Manuscript Corpora
 - αντι του (instead of) (should be a stand alone?) 
 - βραχυ διασταλτεον (place a comma/shortstop) *
 - προς το (regarding the [word])
-- η διπλη (the critical sign) *
+- ✂️η διπλη (the critical sign) *
 - γραφεται και (its also written) (should be a stand alone)
 - προς την (regarding the [word])
 - οτι ου
