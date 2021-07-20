@@ -48,17 +48,17 @@ First Word Significance in the Iliad Manuscript Corpora
 - αντι του (instead of)
 - προς το (regarding the [word])
 - την μεν
-- ινα μη
+- ινα μη 
 - ευ το
 - δια του (with the [word])
 - δεικνυσιν οτι
 - το μεν
-- πιθανως εκ
+- πιθανως εκ (plausibly from/of [word])
 - παρα το
 - ουχ' ως
 - οι μεν
 - ο μεν
-- καλως το
+- καλως το (beautifully the [word])
 - και πως
 - επεστη ταχεως
 - δια το 
