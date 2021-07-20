@@ -7,6 +7,7 @@ AC
 - average length of *scholia* in different documents? (In particular, in MSS like Burney 86 and VA with multiple documents in one MS)
 - can we align *scholia* in multiple MSS on neighboring or nearby lines?
 - can we measure number of *scholia* on given line?
+- can we compare *scholia* by length across different manuscripts?
 
 AH
 
@@ -27,4 +28,4 @@ story themes
 grammatical topics
 
 other topics of concern to commentators
-What are the "greatest hits" of the Iliad? Would those have more scholia because there's an interest in having background info on these greatest hits, or would they have comparatively less scholia because they are well-known episodes?
+
