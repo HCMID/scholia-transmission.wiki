@@ -1,1 +1,1 @@
-* How did we create our topic model? *
+*How did we create our topic model?*
