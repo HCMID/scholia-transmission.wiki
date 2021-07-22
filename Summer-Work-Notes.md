@@ -1,1 +1,3 @@
-*How did we create our topic model?*
+*Editorial Work in the Iliad Manuscripts
+
+*Topic Model Creation
