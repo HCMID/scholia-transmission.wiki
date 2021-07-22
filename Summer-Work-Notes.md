@@ -1,3 +1,3 @@
-*Editorial Work in the Iliad Manuscripts
+* Editorial Work in the Iliad Manuscripts
 
-*Topic Model Creation
+* Topic Model Creation
