@@ -94,3 +94,11 @@ What does it mean to say we've been analyzing?
 
 --- 
 Images Progression: T page --> VS Code or Julia notebook --> Computational Graph
+QR Code with link to scholia transmission homepage 
+
+--- 
+Rose: What we did, why is it important, what the main conclusions are
+
+Augusta: How we did it
+
+Conclusion: Point to the future. What we did this summer grew out of a decade of undergraduate work with the project. We will continue to wrap things up with the goal of presenting at San Fransisco. 
