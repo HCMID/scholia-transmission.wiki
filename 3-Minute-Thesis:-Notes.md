@@ -60,4 +60,13 @@ What did we learn that a DH person wouldn't know?
 
 - We leveraged our expertise in this area to create an unconventional set of features for modeling and classifying the scholia. 
 
+---
+### Outline 
+
+Explain in simple words what our process was. (Burney 86 picture) 
+> We've been editing manuscripts of the Iliad with scholarly notes we call scholia
+
+What does it mean to say we've been analyzing? 
+
+
 
