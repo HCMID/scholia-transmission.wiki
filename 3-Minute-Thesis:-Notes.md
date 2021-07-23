@@ -63,10 +63,34 @@ What did we learn that a DH person wouldn't know?
 ---
 ### Outline 
 
+First sentence: We edited ... and modeled how content in these 10th and 11th century manuscripts reached us from as far back the 3rd c. BCE. 
+
+Why is it important? 
+> Shows us what the ancient people thought about Homer. 
+
+--- 
+Undiscovered scholia content that former scholars chose to leave out because they deemed it unimportant. 
+> Presenting them as they are and not as we think it should be. 
+
+Uncovering patterns because no one has really looked at the big picture in this way.
+
+--- 
+Final target - modeling the scholia with a features set that we can apply machine learning to. 
+Our selection of features grew out of our study of the Greek texts. 
+Mention big impact/takeaway for a DH audience. 
+
+---
+
+
 Explain in simple words what our process was. (Burney 86 picture) 
 > We've been editing manuscripts of the Iliad with scholarly notes we call scholia
+> Tenth and Eleventh Century 
+> We're looking at material that goes back to to the 3c. BCE 
+> Four manuscripts contain different scholarly perspectives, important for analysis. 
 
 What does it mean to say we've been analyzing? 
+> We created a composite, computational model of how the scholia material came to the manuscripts. 
+> We used a language processing method called topic model that sorts recurring patterns of co-occuring terms. 
 
-
-
+--- 
+Images Progression: T page --> VS Code or Julia notebook --> Computational Graph
