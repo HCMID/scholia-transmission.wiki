@@ -44,11 +44,11 @@ What did we learn about the material that a classicist wouldn't know?
 
 - We've seen that the network of transmission that material has traveled through en route to our manuscripts is quite different from the traditional model, the notion of a single simple line of transmission. 
 
--- We're not saying there is one line of scholia transmission and then the scribes just chose which content they wanted to write down. 
+- We're not saying there is one line of scholia transmission and then the scribes just chose which content they wanted to write down. 
 
--- Burney 86 scribe had access to documents and sources that the VB scribe did not. 
+- Burney 86 scribe had access to documents and sources that the VB scribe did not. 
 
--- We can see three or four channels of information through which the scribes accessed this scholia content. 
+- We can see three or four channels of information through which the scribes accessed this scholia content. 
 
 What did we learn that a DH person wouldn't know? 
 
